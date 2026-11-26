@@ -1,0 +1,16 @@
+:root { --fond: #120d1f; --panneau: #1d1530; --bord: #3a2d57; --texte: #f4f0ff; --doux: #b8acd6; --citron: #c6f432; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--fond); color: var(--texte); font: 16px/1.6 "Segoe UI", system-ui, -apple-system, sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 48px 22px 80px; }
+header { display: flex; align-items: center; gap: 14px; margin-bottom: 28px; }
+.logo { width: 46px; height: 46px; border-radius: 12px; background: var(--citron); color: #1a1427; display: grid; place-items: center;
+        font: 900 20px "Segoe UI", sans-serif; }
+h1 { font-size: 30px; line-height: 1.2; margin: 0; }
+h2 { font-size: 20px; margin: 34px 0 8px; color: var(--citron); }
+p, li { color: var(--texte); }
+.doux { color: var(--doux); }
+a { color: var(--citron); }
+nav { display: flex; gap: 18px; flex-wrap: wrap; margin: 6px 0 30px; font-size: 15px; }
+.carte { background: var(--panneau); border: 1px solid var(--bord); border-radius: 14px; padding: 18px 20px; margin: 18px 0; }
+.langue { border-top: 1px solid var(--bord); margin-top: 48px; padding-top: 10px; }
+footer { margin-top: 60px; font-size: 14px; color: var(--doux); }
